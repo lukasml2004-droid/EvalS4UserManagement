@@ -1,0 +1,17 @@
+C:\Users\sabab\source\repos\UserManagement.Business\bin\Debug\net8.0\UserManagement.Business.deps.json
+C:\Users\sabab\source\repos\UserManagement.Business\bin\Debug\net8.0\UserManagement.Business.dll
+C:\Users\sabab\source\repos\UserManagement.Business\bin\Debug\net8.0\UserManagement.Business.pdb
+C:\Users\sabab\source\repos\UserManagement.Business\bin\Debug\net8.0\UserManagement.Core.dll
+C:\Users\sabab\source\repos\UserManagement.Business\bin\Debug\net8.0\UserManagement.Data.dll
+C:\Users\sabab\source\repos\UserManagement.Business\bin\Debug\net8.0\UserManagement.Core.pdb
+C:\Users\sabab\source\repos\UserManagement.Business\bin\Debug\net8.0\UserManagement.Data.pdb
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserManagement.Business.csproj.AssemblyReference.cache
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserManagement.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserManagement.Business.AssemblyInfoInputs.cache
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserManagement.Business.AssemblyInfo.cs
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserManagement.Business.csproj.CoreCompileInputs.cache
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserMana.47147A98.Up2Date
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserManagement.Business.dll
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\refint\UserManagement.Business.dll
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\UserManagement.Business.pdb
+C:\Users\sabab\source\repos\UserManagement.Business\obj\Debug\net8.0\ref\UserManagement.Business.dll
